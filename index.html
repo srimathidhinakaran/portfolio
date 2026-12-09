@@ -1,0 +1,477 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#070711">
+    <title>Srimathi Dhinakaran | Developer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- BACKGROUND -->
+    <canvas id="starfield"></canvas>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <!-- MULTILINGUAL INTRO -->
+    <div class="intro" id="intro">
+        <p class="eyebrow">WELCOME TO MY DIGITAL UNIVERSE</p>
+        <!-- <h1 id="introName">SRIMATHI DHINAKARAN</h1> -->
+         <h1 id="introName" class="intro-name">ஸ்ரீமதி</h1>
+        <div class="loading-bar">
+            <span id="loadingProgress"></span>
+        </div>
+        <p id="introStatus">INITIALIZING EXPERIENCE...</p>
+        <button id="skipIntro">SKIP INTRO ↗</button>
+    </div>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+        <a href="#home" class="logo">SRIMATHI<span>.DEV</span></a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+            ☰
+        </button>
+
+        <nav id="nav">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#achievements">Achievements</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <a href="#contact" class="nav-button">LET'S TALK ↗</a>
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero section" id="home">
+
+            <div class="hero-content reveal">
+                <span class="availability">
+                    <span class="status-dot"></span>
+                    OPEN TO OPPORTUNITIES
+                </span>
+
+                <p class="eyebrow">HELLO, WORLD! ✦</p>
+
+                <h1>
+                    I'm <span class="gradient-text">Srimathi</span><br>
+                    Dhinakaran<span class="accent"></span>
+                </h1>
+
+                <h2 class="typing-line">
+                    <span id="typedRole"></span><span class="cursor">|</span>
+                </h2>
+
+                <p class="hero-description">
+                    I transform ideas into meaningful digital experiences
+                    through code, creativity and continuous learning.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        EXPLORE MY WORK ↗
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        CONTACT ME
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div>
+                        <h3>03+</h3>
+                        <p>PROJECTS</p>
+                    </div>
+                    <div>
+                        <h3>8.28</h3>
+                        <p>CGPA / 10</p>
+                    </div>
+                    <div>
+                        <h3>95.6%</h3>
+                        <p>10TH SCORE</p>
+                    </div>
+                    <div>
+                        <h3>92.83%</h3>
+                        <p>12TH SCORE</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3D VISUAL -->
+            <div class="hero-visual reveal">
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+
+                <div class="hero-core">
+                    <span>S<span class="accent"></span></span>
+                    <p>CODE · CREATE · INNOVATE</p>
+                </div>
+
+                <div class="floating-card float-one">
+                    <span>⌘</span> FULL STACK
+                </div>
+
+                <div class="floating-card float-two">
+                    <span>✦</span> AI / ML
+                </div>
+
+                <div class="floating-card float-three">
+                    <span>◇</span> CREATIVE THINKER
+                </div>
+            </div>
+
+            <a href="#about" class="scroll-down">↓ SCROLL TO EXPLORE</a>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="section" id="about">
+            <div class="section-heading reveal">
+                <p class="eyebrow">01 / WHO AM I?</p>
+                <h2>Behind  the <span class="gradient-text"> Code</span></h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-card glass-card reveal">
+                    <div class="profile-symbol">S</div>
+                    <h3>Srimathi Dhinakaran</h3>
+                    <p class="muted">Computer Science & Engineering Student</p>
+                    <div class="profile-tags">
+                        <span>Developer</span>
+                        <span>Innovator</span>
+                        <span>Learner</span>
+                    </div>
+                </div>
+
+                <div class="about-content reveal">
+                    <h3>Building today. Innovating tomorrow</h3>
+                    <p>
+                        I am a third-year Computer Science and Engineering
+                        student at Kongu Engineering College, Perundurai.
+                        I am passionate about software development,
+                        problem-solving and emerging technologies.
+                    </p>
+                    <p>
+                        I enjoy building practical applications, exploring
+                        full-stack development and experimenting with
+                        AI and Machine Learning. Every project is another
+                        opportunity to learn something new.
+                    </p>
+
+                    <div class="terminal">
+                        <div class="terminal-header">
+                            <span></span><span></span><span></span>
+                            <label>srimathi@developer:~</label>
+                        </div>
+                        <div class="terminal-body">
+                            <p><span>$</span> who_am_i</p>
+                            <p class="terminal-output">Srimathi Dhinakaran</p>
+                            <p><span>$</span> current_focus</p>
+                            <p class="terminal-output">Full Stack Development</p>
+                            <p><span>$</span> mission</p>
+                            <p class="terminal-output">Build meaningful technology_</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EDUCATION -->
+        <section class="section" id="education">
+            <div class="section-heading reveal">
+                <p class="eyebrow">02 / MY JOURNEY</p>
+                <h2>Academic <span class="gradient-text">Timeline</span></h2>
+            </div>
+
+            <div class="timeline">
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card glass-card">
+                        <span class="timeline-year">SECONDARY EDUCATION</span>
+                        <h3>10th Standard</h3>
+                        <p>Academic Achievement</p>
+                        <h2 class="gradient-text">95.6%</h2>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card glass-card">
+                        <span class="timeline-year">HIGHER SECONDARY</span>
+                        <h3>12th Standard</h3>
+                        <p>Academic Achievement</p>
+                        <h2 class="gradient-text">92.83%</h2>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card glass-card">
+                        <span class="timeline-year">UNDERGRADUATE</span>
+                        <h3>B.E. Computer Science and Engineering</h3>
+                        <p>Kongu Engineering College, Perundurai</p>
+                        <h2 class="gradient-text">3rd Year</h2>
+                        <p>CGPA: 8.28 / 10</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section class="section" id="skills">
+            <div class="section-heading reveal">
+                <p class="eyebrow">03 / MY TOOLKIT</p>
+                <h2>Technical  <span class="gradient-text">Arsenal</span></h2>
+            </div>
+
+            <div class="skills-grid">
+
+                <div class="skill-card glass-card reveal">
+                    <span class="skill-icon">⌘</span>
+                    <h3>Frontend</h3>
+                    <div class="skill-tags">
+                        <span>HTML</span><span>CSS</span>
+                        <span>JavaScript</span><span>React.js</span>
+                    </div>
+                </div>
+
+                <div class="skill-card glass-card reveal">
+                    <span class="skill-icon">⌁</span>
+                    <h3>Backend</h3>
+                    <div class="skill-tags">
+                        <span>Node.js</span><span>Express.js</span>
+                        <span>REST APIs</span>
+                    </div>
+                </div>
+
+                <div class="skill-card glass-card reveal">
+                    <span class="skill-icon">◈</span>
+                    <h3>Database</h3>
+                    <div class="skill-tags">
+                        <span>MongoDB</span><span>MySQL</span>
+                    </div>
+                </div>
+
+                <div class="skill-card glass-card reveal">
+                    <span class="skill-icon">⌨</span>
+                    <h3>Programming</h3>
+                    <div class="skill-tags">
+                        <span>Java</span><span>Python</span><span>C++</span>
+                    </div>
+                </div>
+
+                <div class="skill-card glass-card reveal">
+                    <span class="skill-icon">✳</span>
+                    <h3>AI & Machine Learning</h3>
+                    <div class="skill-tags">
+                        <span>ML Fundamentals</span><span>AI Integration</span>
+                    </div>
+                </div>
+
+                <div class="skill-card glass-card reveal">
+                    <span class="skill-icon">⚙</span>
+                    <h3>Tools</h3>
+                    <div class="skill-tags">
+                        <span>Git</span><span>GitHub</span>
+                        <span>VS Code</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="section" id="projects">
+            <div class="section-heading reveal">
+                <p class="eyebrow">04 / WHAT I'VE BUILT</p>
+                <h2>Featured <span class="gradient-text">Projects</span></h2>
+                <p class="section-description">
+                    Ideas transformed into real-world digital experiences.
+                </p>
+            </div>
+
+            <div class="projects-grid">
+
+                <article class="project-card glass-card reveal" data-project="alumnex">
+                    <div class="project-visual project-alumnex">
+                        <span class="project-number">01</span>
+                        <div class="project-art">A<span></span></div>
+                        <span class="project-category">NETWORKING PLATFORM</span>
+                    </div>
+                    <div class="project-info">
+                        <p class="eyebrow">WEB DEVELOPMENT</p>
+                        <h3>Alumnex Connect</h3>
+                        <p>A platform connecting students and alumni for professional networking, career opportunities and knowledge sharing.</p>
+                        <div class="project-tech">
+                            <span>React</span><span>Node.js</span><span>Web Development</span>
+                        </div>
+                        <a href="https://alumnex-connect.onrender.com/" target="_blank" rel="noopener noreferrer" class="project-link">LIVE PROJECT ↗</a>
+                    </div>
+                </article>
+
+                <article class="project-card glass-card reveal" data-project="alarm">
+                    <div class="project-visual project-alarm">
+                        <span class="project-number">02</span>
+                        <div class="project-art">⏰</div>
+                        <span class="project-category">SMART ALARM </span>
+                    </div>
+                    <div class="project-info">
+                        <p class="eyebrow">INTERACTIVE APPLICATION</p>
+                        <h3>Puzzle Alarm</h3>
+                        <p>An interactive alarm application that makes waking up engaging through puzzle-based alarm dismissal.</p>
+                        <div class="project-tech">
+                            <span>React</span><span>Tailwind CSS</span><span>JavaScript</span>
+                        </div>
+                        <a href="https://alarm-pi-three.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">LIVE PROJECT ↗</a>
+                    </div>
+                </article>
+
+                <article class="project-card glass-card reveal" data-project="finthra">
+                    <div class="project-visual project-finthra">
+                        <span class="project-number">03</span>
+                        <div class="project-art">F<span></span></div>
+                        <span class="project-category">FINTHRA</span>
+                    </div>
+                    <div class="project-info">
+                        <p class="eyebrow">AI / ML EXPLORATION</p>
+                        <h3>Finthra</h3>
+                        <p>A financial analysis platform exploring stock information, market trends and portfolio-related insights with AI/ML concepts.</p>
+                        <div class="project-tech">
+                            <span>MERN</span><span>AI / ML</span><span>Data Visualization</span>
+                        </div>
+                        <a href="https://finthra.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">LIVE PROJECT ↗</a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- GAMIFICATION -->
+        <section class="section game-section" id="game">
+            <div class="section-heading reveal">
+                <p class="eyebrow">05 / YOUR EXPLORATION JOURNEY</p>
+                <h2>Developer <span class="gradient-text">Level Up</span></h2>
+                <p class="section-description">Explore my portfolio and collect experience points.</p>
+            </div>
+
+            <div class="game-dashboard glass-card reveal">
+                <div class="game-profile">
+                    <div class="game-avatar">S</div>
+                    <div>
+                        <p class="eyebrow">PLAYER PROFILE</p>
+                        <h3>SRIMATHI.EXE</h3>
+                        <p id="levelName">LEVEL 01 · BEGINNER</p>
+                    </div>
+                </div>
+
+                <div class="xp-info">
+                    <div><span>EXPERIENCE POINTS</span><strong><span id="xpValue">0</span> XP</strong></div>
+                    <div class="xp-track"><span id="xpBar"></span></div>
+                    <p id="xpNext">Explore the portfolio to earn XP!</p>
+                </div>
+
+                <div class="badges" id="badges">
+                    <div class="badge-item" data-badge="explorer"><span>✦</span><p>EXPLORER</p></div>
+                    <div class="badge-item" data-badge="learner"><span>⌘</span><p>LEARNER</p></div>
+                    <div class="badge-item" data-badge="builder"><span>◇</span><p>BUILDER</p></div>
+                    <div class="badge-item" data-badge="connector"><span>↗</span><p>CONNECTOR</p></div>
+                </div>
+                <button class="reset-game" id="resetGame" type="button">RESET GAME PROGRESS</button>
+            </div>
+        </section>
+
+        <!-- ACHIEVEMENTS -->
+        <section class="section" id="achievements">
+            <div class="section-heading reveal">
+                <p class="eyebrow">06 / MILESTONES</p>
+                <h2>Achievements & <span class="gradient-text">Highlights</span></h2>
+            </div>
+
+            <div class="achievement-grid">
+                <div class="achievement-card glass-card reveal">
+                    <span class="achievement-icon">🏆</span>
+                    <p class="eyebrow">HACKATHON</p>
+                    <h3>VIT Bhopal Health Hackathon</h3>
+                    <p>Achieved Top 50 position.</p>
+                </div>
+                <div class="achievement-card glass-card reveal">
+                    <span class="achievement-icon">⚡</span>
+                    <p class="eyebrow">HACKATHON</p>
+                    <h3>KPR Smart Learning System</h3>
+                    <p>24-hour hackathon · Frontend Developer.</p>
+                </div>
+                <div class="achievement-card glass-card reveal">
+                    <span class="achievement-icon">🤖</span>
+                    <p class="eyebrow">IOT</p>
+                    <h3>KEC Mini Hackathon</h3>
+                    <p>8-hour IoT hackathon participation.</p>
+                </div>
+                <div class="achievement-card glass-card reveal">
+                    <span class="achievement-icon">📄</span>
+                    <p class="eyebrow">PAPER PRESENTATION</p>
+                    <h3>Scientium</h3>
+                    <p>Paper presentation · 28 February 2025.</p>
+                </div>
+                <div class="achievement-card glass-card reveal">
+                    <span class="achievement-icon">💻</span>
+                    <p class="eyebrow">NATIONAL HACKATHON</p>
+                    <h3>30-Hour Web Hackathon</h3>
+                    <p>National-level hackathon participation.</p>
+                </div>
+
+
+                <div class="achievement-card glass-card reveal">
+                    <span class="achievement-icon">🏆</span>
+                    <p class="eyebrow">PROOF OF CONCEPT</p>
+                    <h3>3rd Prize – POC Competition</h3>
+                    <p>Kongu Engineering College (KEC)</p>                    
+                </div>
+
+
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="section contact-section" id="contact">
+            <div class="contact-box glass-card reveal">
+                <p class="eyebrow">07 / HAVE A PROJECT IN MIND?</p>
+                <h2>Let's create something <span class="gradient-text">extraordinary</span></h2>
+                <p>Have an idea, an opportunity or an interesting project? I'd love to connect and build something meaningful.</p>
+
+                <div class="contact-actions">
+                    <a href="https://github.com/SrimanKumarV" target="_blank" rel="noopener noreferrer" class="btn btn-primary">GITHUB ↗</a>
+                    <a href="mailto:YOUR_EMAIL@example.com" class="btn btn-outline" id="emailLink">EMAIL ME ↗</a>
+                </div>
+                <p class="contact-note">Replace the email placeholder with your actual email address before publishing.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <a class="logo" href="#home">SRIMATHI<span>.DEV</span></a>
+        <p>DESIGNED & DEVELOPED BY SRIMATHI DHINAKARAN</p>
+        <p>© <span id="year"></span> · BUILD. LEARN. REPEAT.</p>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <button id="backToTop" aria-label="Back to top">↑</button>
+
+</body>
+</html>
